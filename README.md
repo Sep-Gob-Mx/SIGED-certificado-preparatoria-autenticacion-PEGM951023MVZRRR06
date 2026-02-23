@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-PEGM951023MVZRRR06
+PEGM951023MVZRRR06
